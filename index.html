@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Audio Player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="player-container">
+        <div class="player-card">
+            <!-- Header -->
+            <div class="player-header">
+                <div class="header-icon" id="playlistBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="header-icon" id="settingsBtn">
+                    <i class="fas fa-cog"></i>
+                </div>
+            </div>
+
+            <!-- Main Section -->
+            <div class="main-section">
+                <!-- Album Art -->
+                <div class="album-art-wrapper">
+                    <div class="album-art" id="albumArt">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
+                            alt="Album Cover" id="albumImage">
+                    </div>
+                    <div class="vinyl-center"></div>
+                </div>
+
+                <!-- Player Circle -->
+                <div class="player-circle">
+                    <button class="circle-btn btn-repeat" id="repeatBtn" title="Repeat">
+                        <i class="fas fa-repeat"></i>
+                    </button>
+                    <button class="circle-btn btn-prev" id="prevBtn" title="Previous">
+                        <i class="fas fa-backward"></i>
+                    </button>
+                    <button class="btn-play-center" id="playBtn" title="Play/Pause">
+                        <i class="fas fa-play" id="playIcon"></i>
+                    </button>
+                    <button class="circle-btn btn-next" id="nextBtn" title="Next">
+                        <i class="fas fa-forward"></i>
+                    </button>
+                    <button class="circle-btn btn-shuffle" id="shuffleBtn" title="Shuffle">
+                        <i class="fas fa-shuffle"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Song Info -->
+            <div class="song-info">
+                <h2 class="song-title" id="songTitle">Electric Dreams</h2>
+                <p class="song-artist" id="songArtist">Synthwave Collective</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-section">
+                <div class="progress-bar-wrapper" id="progressWrapper">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="time-display">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">3:45</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Element (Demo - No actual audio) -->
+    <audio id="audio"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
